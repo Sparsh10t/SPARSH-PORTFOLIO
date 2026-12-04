@@ -115,7 +115,7 @@ export default function Contact() {
             
             {/* LinkedIn */}
             <a 
-              href="https://www.linkedin.com/in/sparsh-gupta-59711a325?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
+              href="https://www.linkedin.com/in/sparsh-gupta-59711a325/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="flex flex-col items-center gap-2 group text-xs text-gray-400 font-semibold hover:text-blue-400 transition-colors"

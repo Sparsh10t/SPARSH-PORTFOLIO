@@ -1,12 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Shield } from 'lucide-react';
 
 // Import project icon assets
 import expenseImg from '../../images/expense.png';
 import todoImg from '../../images/check-list.png';
 import tictactoeImg from '../../images/TICTACTOE.png';
 import rpsImg from '../../images/rock-paper-scissor.png';
-import calcImg from '../../images/calculator.png';
 import trainImg from '../../images/train.png';
 import cartImg from '../../images/cart.png';
 import personalImg from '../../images/personal.png';
@@ -15,11 +15,20 @@ import inva from '../../images/inva.jpg';
 export default function Projects() {
   const projectsData = [
     {
-     title: 'InventraAI',
-     icon: inva,
-     description: 'Full-stack inventory management platform with AI chatbot, analytics, and forecasting capabilities.',
-     liveLink: 'https://inventra-ai-ai-inventory-management.vercel.app/',
-     codeLink: 'https://github.com/Sparsh10t/InventraAI-AI-inventory-management-system.git' 
+      title: 'MCP Bulwark',
+      LucideIcon: Shield,
+      description: 'Zero-trust AI agent security gateway between agents and MCP tool servers with JWT auth, deny-by-default RBAC, SSRF/path-traversal policy, prompt-injection detection, and SHA-256 hash-chained audit ledger.',
+      tech: ['TypeScript', 'Express', 'React', 'PostgreSQL', 'Gemini API', 'MCP'],
+      liveLink: 'https://mcp-security-gateway.vercel.app/',
+      codeLink: 'https://github.com/Sparsh10t/MCP_security_gateway'
+    },
+    {
+      title: 'InventraAI',
+      icon: inva,
+      description: 'AI-powered inventory management system with JWT auth, RBAC, Google Gemini API business assistant, interactive Bar/Pie/Line charts, and CSV report exports.',
+      tech: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Gemini API', 'JWT'],
+      liveLink: 'https://inventra-ai-ai-inventory-management.vercel.app/',
+      codeLink: 'https://github.com/Sparsh10t/InventraAI-AI-inventory-management-system.git' 
     },
     {
       title: 'Expense Tracker',
@@ -48,13 +57,6 @@ export default function Projects() {
       description: 'An interactive Rock-Paper-Scissors game with scoreboard tracking and automated computer plays.',
       liveLink: 'https://rock-paper-scissors-sparsh.vercel.app/',
       codeLink: 'https://github.com/Sparsh10t/ROCK-PAPER-SCISSORS-SPARSH'
-    },
-    {
-      title: 'Simple Calculator',
-      icon: calcImg,
-      description: 'A sleek, simple calculator built using HTML, CSS, and JavaScript with a neat dark UI theme.',
-      liveLink: 'https://sparsh-portfolio-calc.vercel.app/',
-      codeLink: 'https://github.com/Sparsh10t/CALCULATOR-SPARSH'
     },
     {
       title: 'Train Management',
@@ -127,11 +129,15 @@ export default function Projects() {
           >
             {/* Project Icon Container */}
             <div className="w-14 h-14 rounded-2xl border border-blue-500/30 bg-blue-500/10 flex items-center justify-center p-2.5 overflow-hidden transition-transform duration-300 group-hover:scale-105 group-hover:bg-blue-500/20">
-              <img 
-                src={project.icon} 
-                alt={project.title} 
-                className="w-full h-full object-contain" 
-              />
+              {project.LucideIcon ? (
+                <project.LucideIcon className="w-8 h-8 text-blue-400" />
+              ) : (
+                <img 
+                  src={project.icon} 
+                  alt={project.title} 
+                  className="w-full h-full object-contain" 
+                />
+              )}
             </div>
 
             {/* Project Details */}
@@ -142,6 +148,18 @@ export default function Projects() {
               <p className="text-gray-400 text-sm leading-relaxed min-h-[60px]">
                 {project.description}
               </p>
+              {project.tech && (
+                <div className="flex flex-wrap gap-1.5 pt-1">
+                  {project.tech.map((t, tIndex) => (
+                    <span
+                      key={tIndex}
+                      className="px-2.5 py-0.5 border border-blue-500/20 rounded-full text-[11px] font-medium text-blue-300 bg-blue-500/5"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
 
             {/* Project Links */}

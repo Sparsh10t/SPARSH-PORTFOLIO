@@ -40,15 +40,15 @@ export default function About() {
           
           <div className="space-y-6 text-gray-300 text-lg sm:text-xl leading-relaxed">
             <p>
-              I’m currently pursuing my B.Tech in Computer Science Engineering at the
-              <span className="text-blue-400 font-semibold">Bundelkhand Institute of Engineering & Technology (BIET) Jhansi</span>. 
-              I have a strong interest in Web Development, Data Structures & Algorithms, and AI/ML, and I’m continuously working to improve my skills in these areas.
+              I’m currently pursuing my B.Tech in Computer Science Engineering at{' '}
+              <span className="text-blue-400 font-semibold">Bundelkhand Institute of Engineering and Technology (BIET), Jhansi</span>{' '}
+              (2024–2028, GPA: 8.98/10). I specialize in building full-stack and AI-powered applications using React, TypeScript, Node.js, Express, PostgreSQL, and MongoDB.
             </p>
             <p>
-              Over the past year, I have built a strong foundation in programming, completed core web development concepts, worked on personal projects, and consistently improved my problem-solving abilities through coding practice.
+              Recently, I built <span className="text-blue-400 font-semibold">MCP Bulwark</span>, a zero-trust security gateway for AI agents and MCP tool servers, alongside <span className="text-blue-400 font-semibold">InventraAI</span>, an LLM-powered inventory management platform.
             </p>
             <p>
-              Looking ahead, I aim to gain industry experience through internships, build impactful AI-powered applications, and grow into a skilled software engineer capable of creating innovative technology solutions.
+              Alongside development, I have a strong foundation in Data Structures & Algorithms (C++), with 200+ problems solved across LeetCode, GeeksforGeeks, and Codeforces, and was selected for Round 2 of Flipkart GRiD-8.0 and twice in SIH college-level internal rounds.
             </p>
           </div>
         </motion.div>

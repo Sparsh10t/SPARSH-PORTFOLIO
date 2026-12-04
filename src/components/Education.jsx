@@ -5,10 +5,10 @@ export default function Education() {
   const educationData = [
     {
       year: '2024 - 2028',
-      title: 'Bachelor of Computer Science',
-      institution: 'Bundelkhand Institute Of Engineering And Technology, Jhansi',
-      description: 'Specialized in Software Engineering and Web Development.',
-      tags: ['SGPA: 8.05', 'Data Structures', 'Algorithms', 'Web Dev'],
+      title: 'B.Tech Computer Science Engineering',
+      institution: 'Bundelkhand Institute of Engineering and Technology, Jhansi',
+      description: 'Pursuing B.Tech in Computer Science Engineering with focus on Full-Stack Development, AI Agents, and Core CS.',
+      tags: ['GPA: 8.98 / 10', 'DSA', 'OOP & DBMS', 'OS & Networks'],
       icon: '🎓',
       isLeft: true
     },

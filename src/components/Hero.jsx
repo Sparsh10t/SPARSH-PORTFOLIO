@@ -54,7 +54,7 @@ export default function Hero() {
           transition={{ delay: 0.6, duration: 0.6 }}
           className="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-10"
         >
-          I am a passionate Computer Science student with a strong interest in Data Structures & Algorithms, Web Development, and AI/ML, focused on building solutions to real-world problems.
+          B.Tech Computer Science student building full-stack and AI-powered applications with React, Node.js, Express, PostgreSQL/MongoDB, and AI agent security systems, backed by a strong foundation in Data Structures & Algorithms (C++).
         </motion.p>
 
         <motion.div 
@@ -69,7 +69,7 @@ export default function Hero() {
             </button>
           </a>
           <a 
-            href="https://drive.google.com/file/d/15MVPWtTRNqGOw4SDamJa8ApFH9ARtgS6/view?usp=drivesdk" 
+            href="https://drive.google.com/file/d/1Wvn8Ek-GEj15DjvDDui2aaNGXfgfyV4w/view?usp=sharing" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="w-full sm:w-auto"

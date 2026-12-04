@@ -11,12 +11,13 @@ export default function Header() {
     { name: 'SKILLS', href: '#skills', id: 'skills' },
     { name: 'PROJECTS', href: '#projects', id: 'projects' },
     { name: 'EDUCATION', href: '#education', id: 'education' },
+    { name: 'ACHIEVEMENTS', href: '#achievements', id: 'achievements' },
     { name: 'CONTACT ME', href: '#contact', id: 'contact' },
   ];
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'skills', 'projects', 'education', 'contact'];
+      const sections = ['home', 'about', 'skills', 'projects', 'education', 'achievements', 'contact'];
       const scrollPosition = window.scrollY + 250; // Offset for detection
 
       for (const section of sections) {

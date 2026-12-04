@@ -1,14 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Bot, Database } from 'lucide-react';
 
 import reactLogo from '../../images/react.png';
 import jsLogo from '../../images/js.png';
 import nodeLogo from '../../images/nodejs.png';
-import expressLogo from '../../images/Express.png';
-import mongoLogo from '../../images/MongoDB.png';
-import htmlcssLogo from '../../images/coding.png';
 import cppLogo from '../../images/c-.png';
-import tailwindLogo from '../../images/tcss.webp';
 import dsaLogo from '../../images/hierarchical-structure.png';
 import gitLogo from '../../images/github.png';
 import pythonLogo from '../../images/python.png';
@@ -16,92 +13,76 @@ import pythonLogo from '../../images/python.png';
 export default function Skills() {
   const skillsData = [
     {
-      name: 'REACT JS',
-      icon: reactLogo,
-      level: 'INTERMEDIATE',
-      levelColor: 'text-orange-400 border-orange-400/25 bg-orange-400/5',
-      percentage: 60,
-      tags: ['Components', 'State/Props', 'Hooks'],
+      name: 'AI & AGENTS',
+      LucideIcon: Bot,
+      level: 'ADVANCED',
+      levelColor: 'text-blue-400 border-blue-400/25 bg-blue-400/5',
+      percentage: 85,
+      tags: ['LLM Integration', 'RAG', 'MCP', 'LangChain', 'LangGraph'],
     },
     {
-      name: 'JAVASCRIPT',
+      name: 'FRONTEND',
+      icon: reactLogo,
+      level: 'ADVANCED',
+      levelColor: 'text-blue-400 border-blue-400/25 bg-blue-400/5',
+      percentage: 85,
+      tags: ['React', 'Tailwind CSS', 'HTML5', 'CSS3'],
+    },
+    {
+      name: 'TYPESCRIPT & JS',
       icon: jsLogo,
       level: 'ADVANCED',
       levelColor: 'text-blue-400 border-blue-400/25 bg-blue-400/5',
-      percentage: 75,
-      tags: ['DOM', 'Functions', 'Async'],
+      percentage: 85,
+      tags: ['TypeScript', 'JavaScript', 'Async/ES6+'],
     },
     {
-      name: 'NODE JS',
+      name: 'NODE & EXPRESS JS',
       icon: nodeLogo,
+      level: 'ADVANCED',
+      levelColor: 'text-green-400 border-green-400/25 bg-green-400/5',
+      percentage: 80,
+      tags: ['Node.js', 'Express.js', 'REST APIs', 'JWT Auth', 'RBAC'],
+    },
+    {
+      name: 'DATABASES',
+      LucideIcon: Database,
       level: 'INTERMEDIATE',
-      levelColor: 'text-green-400 border-green-400/25 bg-green-400/5',
-      percentage: 60,
-      tags: ['Event Loop', 'File System', 'Async Programming'],
+      levelColor: 'text-blue-400 border-blue-400/25 bg-blue-400/5',
+      percentage: 75,
+      tags: ['PostgreSQL', 'MongoDB', 'Redis', 'SQL'],
     },
     {
-      name: 'EXPRESS JS',
-      icon: expressLogo,
-      level: 'INTERMEDIATE',
-      levelColor: 'text-green-400 border-green-400/25 bg-green-400/5',
-      percentage: 60,
-      tags: ['Routing', 'Middleware', 'Rest APIs'],
-    },
-    {
-      name: 'MONGO DB',
-      icon: mongoLogo,
-      level: 'INTERMEDIATE',
-      levelColor: 'text-green-400 border-green-400/25 bg-green-400/5',
-      percentage: 60,
-      tags: ['CRUD operations', 'Schema Design', 'Aggregation'],
-    },
-    {
-      name: 'HTML/CSS',
-      icon: htmlcssLogo,
-      level: 'EXPERT',
-      levelColor: 'text-green-400 border-green-400/25 bg-green-400/5',
-      percentage: 95,
-      tags: ['HTML5', 'CSS3'],
-    },
-    {
-      name: 'C, C++ PROGRAMMING',
+      name: 'C / C++ PROGRAMMING',
       icon: cppLogo,
       level: 'EXPERT',
       levelColor: 'text-green-400 border-green-400/25 bg-green-400/5',
       percentage: 95,
-      tags: ['OOPS', 'STL', 'Pointer'],
+      tags: ['C++', 'C', 'OOP', 'STL'],
     },
     {
-      name: 'TAILWIND CSS',
-      icon: tailwindLogo,
-      level: 'ADVANCED',
-      levelColor: 'text-blue-400 border-blue-400/25 bg-blue-400/5',
-      percentage: 80,
-      tags: ['Layout', 'Flex/Grid', 'Styling'],
-    },
-    {
-      name: 'DSA',
+      name: 'DSA & CORE CS',
       icon: dsaLogo,
-      level: 'INTERMEDIATE',
+      level: 'ADVANCED',
       levelColor: 'text-purple-400 border-purple-400/25 bg-purple-400/5',
-      percentage: 60,
-      tags: ['Linked-list', 'Stacks/Queues', 'Sorting'],
+      percentage: 85,
+      tags: ['DSA (200+)', 'DBMS', 'OS', 'Computer Networks'],
     },
     {
-      name: 'GIT/GITHUB',
+      name: 'TOOLS & PLATFORMS',
       icon: gitLogo,
-      level: 'INTERMEDIATE',
+      level: 'ADVANCED',
       levelColor: 'text-purple-400 border-purple-400/25 bg-purple-400/5',
-      percentage: 60,
-      tags: ['Commit', 'Branches', 'Push/Pull'],
+      percentage: 80,
+      tags: ['Git & GitHub', 'Docker', 'Vercel', 'Render'],
     },
     {
       name: 'PYTHON',
       icon: pythonLogo,
-      level: 'FAMILIAR',
+      level: 'INTERMEDIATE',
       levelColor: 'text-orange-400 border-orange-400/25 bg-orange-400/5',
-      percentage: 25,
-      tags: ['Function', 'OOPS', 'Libraries'],
+      percentage: 65,
+      tags: ['Python', 'Scripting', 'AI Tooling'],
     },
   ];
 
@@ -146,11 +127,15 @@ export default function Skills() {
           >
             <div className="flex justify-between items-center">
               <h3 className="text-white text-lg font-bold flex items-center gap-3">
-                <img 
-                  className="w-7 h-7 sm:w-8 sm:h-8 object-contain transition-transform duration-300 group-hover:scale-110" 
-                  src={skill.icon} 
-                  alt={skill.name} 
-                />
+                {skill.LucideIcon ? (
+                  <skill.LucideIcon className="w-7 h-7 sm:w-8 sm:h-8 text-blue-400 transition-transform duration-300 group-hover:scale-110" />
+                ) : (
+                  <img 
+                    className="w-7 h-7 sm:w-8 sm:h-8 object-contain transition-transform duration-300 group-hover:scale-110" 
+                    src={skill.icon} 
+                    alt={skill.name} 
+                  />
+                )}
                 {skill.name}
               </h3>
               <span className={`px-2.5 py-1 border rounded-full text-[10px] font-semibold tracking-wider ${skill.levelColor}`}>
